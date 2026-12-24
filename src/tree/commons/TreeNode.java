@@ -1,4 +1,4 @@
-package commons;
+package tree.commons;
 
 public class TreeNode {
   public int val;

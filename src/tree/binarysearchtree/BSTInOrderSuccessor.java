@@ -1,8 +1,7 @@
-package binarysearchtree;
+package tree.binarysearchtree;
 
-import com.sun.source.tree.Tree;
-import commons.TreeBuilder;
-import commons.TreeNode;
+import tree.commons.TreeBuilder;
+import tree.commons.TreeNode;
 import java.util.Stack;
 
 /**
