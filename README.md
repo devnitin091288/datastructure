@@ -1,2 +1,2 @@
 # datastructure
-Solutions for DS common questions.  
+Java data structures and algorithms with illustrated examples, explanations, and complexity analysis.
